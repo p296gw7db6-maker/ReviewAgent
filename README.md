@@ -198,3 +198,9 @@ Telemetry is off unless you opt in. The update check and second-model reviews (w
 ## License
 
 MIT. Free forever. Go build something.
+
+## Working in this fork
+
+[Project instructions](AGENTS.md) · [Claude Code](CLAUDE.md) · [Handoff](STATUS.md)
+
+Keep the existing project checklists. Tools, installation, background jobs and paid evaluations need a separate decision.

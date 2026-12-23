@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # gstack development
 
 ## Commands
